@@ -1,6 +1,43 @@
 {
-  "lastUpdate": "2026-12-26 05:12:24",
+  "lastUpdate": "2026-12-26 11:40:24",
   "data": [
+    {
+      "title": "actualite.cd",
+      "trafficCount": "200+",
+      "pubDate": "Sat, 26 Dec 2026 00:30:00 -0800",
+      "picture": "",
+      "pictureSource": "",
+      "relatedSearch": [],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "weather",
+      "trafficCount": "200+",
+      "pubDate": "Fri, 25 Dec 2026 20:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHoQtCn1n1X3MUsH7wcqiccPTOsvm2x3EeClR73F9SSw7MxdrFt5q71okQjEQ",
+      "pictureSource": "WSYX",
+      "relatedSearch": [
+        {
+          "title": "Columbus Weather: Sunny, blustery Friday turns partly cloudy Saturday, wintry mix Sunday",
+          "snippet": "",
+          "url": "https://abc6onyourside.com/news/local/columbus-weather-sunny-blustery-friday-turns-partly-cloudy-saturday-wintry-mix-sunday",
+          "source": "WSYX"
+        },
+        {
+          "title": "Cold As Santa Arrives In Cincinnati",
+          "snippet": "",
+          "url": "https://www.wlwt.com/article/cold-as-santa-arrives-in-cincinnati/74792068",
+          "source": "WLWT"
+        },
+        {
+          "title": "Possible Evening Snow Chances, Sunnier and a bit Milder on Christmas Day",
+          "snippet": "",
+          "url": "https://www.wlfi.com/2026/12/24/possible-evening-snow-chances-sunnier-bit-milder-christmas-day/",
+          "source": "WLFI"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
     {
       "title": "meteo",
       "trafficCount": "100+",
@@ -14,54 +51,35 @@
       "title": "météo demain",
       "trafficCount": "10000+",
       "pubDate": "Fri, 25 Dec 2026 11:00:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ZsoWb_pkhKWEh1phPTC77m3V6AYO9kyBt7VWCyvWFtSG1ZWrHA4qUyR9yNE",
-      "pictureSource": "Infoclimat",
-      "relatedSearch": [
-        {
-          "title": "Retour de la grisaille",
-          "snippet": "",
-          "url": "https://www.infoclimat.fr/photolive-photos-meteo-347171-retour-de-la-grisaille.html",
-          "source": "Infoclimat"
-        },
-        {
-          "title": "Météo demain : un samedi dans la grisaille et la douceur avant le changement...",
-          "snippet": "",
-          "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-24/meteo-demain-un-samedi-au-calme-et-dans-la-douceur-95488",
-          "source": "La Chaîne Météo"
-        },
-        {
-          "title": "Météo aujourd'hui : un samedi dans la grisaille et la douceur avant le changement...",
-          "snippet": "",
-          "url": "https://www.meteoconsult.fr/actualites-meteo/2026-12-25/95495-meteo-aujourd-hui-un-samedi-dans-la-grisaille-et-la-douceur-avant-le-changement",
-          "source": "METEO CONSULT"
-        }
-      ],
+      "picture": "",
+      "pictureSource": "",
+      "relatedSearch": [],
       "link": "https://imtaqin.id/"
     },
     {
       "title": "weather tomorrow",
       "trafficCount": "1000+",
       "pubDate": "Fri, 25 Dec 2026 10:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL3N3BbhwGycGH9MXajrr0y_8uoysoVwhFGIy2cR7IAQgHvP8e2C1OwkhFeao",
-      "pictureSource": "DW.com",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8A-IyA2eypB4HvuZmpNgUL5Gzx1z-aWj6-NXc_ph7ZBZ5ftJVY7071ApYchg",
+      "pictureSource": "Maui Now",
       "relatedSearch": [
         {
-          "title": "India news: Dense fog descends over New Delhi",
+          "title": "Maui Weather Forecast for December 25, 2026",
           "snippet": "",
-          "url": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669",
-          "source": "DW.com"
+          "url": "https://mauinow.com/2026/12/25/maui-weather-forecast-for-december-25-2026/",
+          "source": "Maui Now"
         },
         {
-          "title": "City sees 6th day of ‘very poor’ air; rain likely to provide relief | Hindustan Times Noida - newspaper",
+          "title": "Hawaii County Weather Forecast for December 26, 2026",
           "snippet": "",
-          "url": "https://www.magzter.com/stories/newspaper/Hindustan-Times-Noida/CITY-SEES-6TH-DAY-OF-VERY-POOR-AIR-RAIN-LIKELY-TO-PROVIDE-RELIEF",
-          "source": "Magzter"
+          "url": "https://bigislandnow.com/2026/12/25/hawaii-county-weather-forecast-for-december-26-2026/",
+          "source": "Big Island Now"
         },
         {
-          "title": "Delhi AQI Today: AQI Dips to 317, But Danger Still Lurks Across Capital",
+          "title": "Hawaii County Weather Forecast for December 21, 2026",
           "snippet": "",
-          "url": "https://www.dynamitenews.com/national/delhi-aqi-today-air-quality-pollution",
-          "source": "Dynamite News"
+          "url": "https://bigislandnow.com/2026/12/20/hawaii-county-weather-forecast-for-december-21-2026/",
+          "source": "Big Island Now"
         }
       ],
       "link": "https://imtaqin.id/"
@@ -74,22 +92,22 @@
       "pictureSource": "RFI",
       "relatedSearch": [
         {
-          "title": "Wembanyama leads Spurs past Knicks, LeBron makes triumphant return to LA",
+          "title": "Wemby scores 41 as Spurs edge Knicks, Celtics thrash Heat",
           "snippet": "",
-          "url": "https://www.rfi.fr/en/sports/20261226-wembanyama-leads-spurs-past-knicks-lebron-makes-triumphant-return-to-la",
+          "url": "https://www.rfi.fr/en/sports/20261225-wemby-s-41-points-fuel-spurs-in-christmas-win-over-knicks",
           "source": "RFI"
         },
         {
-          "title": "Caitlin Clark has two-word reaction to Victor Wembanyama’s Christmas Day",
+          "title": "Mitch Johnson: “We have a hell of a lot of talent”",
           "snippet": "",
-          "url": "https://www.hitc.com/caitlin-clark-has-two-word-reaction-to-victor-wembanyamas-christmas-day/",
-          "source": "HITC"
+          "url": "https://www.talkbasket.net/236345-mitch-johnson-we-have-a-hell-of-a-lot-of-talent",
+          "source": "TalkBasket.net"
         },
         {
-          "title": "NBA: San Antonio Spurs at New York Knicks",
+          "title": "Caitlin Clark Reacts to Victor Wembanyama’s Christmas 41",
           "snippet": "",
-          "url": "https://www.reutersconnect.com/item/nba-san-antonio-spurs-at-new-york-knicks/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjEzMjA",
-          "source": "Reuters Connect"
+          "url": "https://sports.yahoo.com/nba/articles/caitlin-clark-reacts-victor-wembanyama-235040281.html",
+          "source": "Yahoo Sports"
         }
       ],
       "link": "https://imtaqin.id/"
@@ -98,26 +116,26 @@
       "title": "lamine yamal",
       "trafficCount": "200+",
       "pubDate": "Fri, 25 Dec 2026 10:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx64GU-jVogy27zqm1JPZ7jFMIF_YXbn2BGQnOhXYgjyn3w-sXHArhgCYobmg",
-      "pictureSource": "Limapagi",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8rEKpjJ8oNX38Cw6xv0S5muACN_q3rY8On3I8_5OUNuQ0P5-NEvhwudeKENI",
+      "pictureSource": "Yahoo Sports",
       "relatedSearch": [
         {
-          "title": "Lamine Yamal Meets Jake Paul Ahead of Doumbe Fight",
+          "title": "Lamine Yamal Leads Soccer's Next Generation of Stars",
           "snippet": "",
-          "url": "https://www.limapagi.id/en/yamal-meets-jake-paul-doumbe-fight",
-          "source": "Limapagi"
+          "url": "https://sports.yahoo.com/general/videos/lamine-yamal-leads-soccers-next-134208938.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Lamine Yamal's sweet moments with Achraf Hakimi and Paul Pogba in Jake Paul fight – spotted",
+          "title": "Lamine Yamal Leads Soccer's Next Generation; Morocco Reach Quarterfinals After Beating Austria and Canada",
           "snippet": "",
-          "url": "https://tribuna.com/en/blogs/lamine-yamals-sweet-moments-with-achraf-hakimi-and-paul-pogb/",
-          "source": "Tribuna.com"
+          "url": "https://m.dongqiudi.com/en/news/519753",
+          "source": "懂球帝"
         },
         {
-          "title": "Yamal the jinx? Barcelona star's prediction with Jake Paul before Cedric Doumbe fight goes badly wrong",
+          "title": "Lamine Yamal Leads Soccer's Next Generation of Stars",
           "snippet": "",
-          "url": "https://tribuna.com/en/blogs/yamal-the-jinx-barcelona-stars-prediction-with-jake-paul-bef/",
-          "source": "Tribuna.com"
+          "url": "https://www.sportsgrid.com/soccer/video/lamine-yamal-leads-soccers-next-generation-of-stars",
+          "source": "SportsGrid"
         }
       ],
       "link": "https://imtaqin.id/"
@@ -126,7 +144,7 @@
       "title": "cuba",
       "trafficCount": "500+",
       "pubDate": "Fri, 25 Dec 2026 07:30:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyJC4N_iuA7gAnjIGqKW5N45Xi9BWGCgzVcGPd6Y9srL31SSz1WpXTHGTpeEs",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTv79swtw8cMuUCXcewZUrrWqgn6-IAwpXY_L18Ec3bGl2TACNmg8ysH0L3MrA",
       "pictureSource": "CNN",
       "relatedSearch": [
         {
@@ -136,128 +154,44 @@
           "source": "CNN"
         },
         {
-          "title": "US warship, the USS Hershel \"Woody\" Williams, spotted headed for Cuba",
+          "title": "US warship spotted off coast of Cuba",
           "snippet": "",
-          "url": "https://abc7.com/story/us-warship-uss-hershel-woody-williams-spotted-headed-cuba/20196598/",
-          "source": "ABC7 Los Angeles"
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/26/us-navy-warship-seen-off-cuba-by-cruise-passengers/",
+          "source": "The Telegraph"
         },
         {
-          "title": "US warship spotted off Cuban coast as fears of strike grow",
+          "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
           "snippet": "",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
-          "source": "Al Jazeera"
+          "url": "https://www.dw.com/en/trump-doesnt-rule-out-us-military-action-against-cuba/a-80293716",
+          "source": "DW.com"
         }
       ],
       "link": "https://imtaqin.id/"
     },
     {
       "title": "donald trump",
-      "trafficCount": "500+",
+      "trafficCount": "1000+",
       "pubDate": "Fri, 25 Dec 2026 06:10:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLYda-iURqLwb5j-od5GG9zPwiqBex3yTZ6Q_ncVhAqao2QUX57eEu4U9k-xo",
-      "pictureSource": "Reuters",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe1eKR1J4g2h_GZzCUJrbxCUNhHwg0fkKFzJmSA_Uj5Og8e2_5ce-3MrfZZNs",
+      "pictureSource": "Tippah News",
       "relatedSearch": [
         {
-          "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+          "title": "Greene warns Trump could hurt Republican candidates in 2028",
           "snippet": "",
-          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-          "source": "Reuters"
+          "url": "https://tippahnews.com/national-news/greene-warns-trump-could-hurt-republican-candidates-in-2028/",
+          "source": "Tippah News"
         },
         {
-          "title": "Trump will sign sweeping export controls bill despite reservations",
+          "title": "Marjorie Taylor Greene Says Republicans Could Lose 2028 Election Unless They Ditch Trump's Playbook, Call",
           "snippet": "",
-          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-          "source": "NBC News"
+          "url": "https://www.benzinga.com/news/politics/26/12/64323939/marjorie-taylor-greene-trump-2028-election",
+          "source": "Benzinga"
         },
         {
-          "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down",
+          "title": "Marjorie Taylor Greene calls Trump a 'Trojan Horse' while outlining Republicans' 2028 challenges",
           "snippet": "",
-          "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
-          "source": "WSJ"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "doha",
-      "trafficCount": "2000+",
-      "pubDate": "Fri, 25 Dec 2026 03:00:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNI5mAlMQm-QupXOhynb6ZcgAs-S9buHpqDGzcBr2qgnB8ciCMkaihicNuNLM",
-      "pictureSource": "ILoveQatar.net",
-      "relatedSearch": [
-        {
-          "title": "T50 Championship Final 2027",
-          "snippet": "",
-          "url": "https://www.iloveqatar.net/events/sports/t50-championship-final-doha-qatar-2027",
-          "source": "ILoveQatar.net"
-        },
-        {
-          "title": "Qatar poised to host Triathlon World Tour Finals from 2027-29 | Gulf Times",
-          "snippet": "",
-          "url": "https://www.gulf-times.com/article/740822/qatar/qatar-poised-to-host-triathlon-world-tour-finals-from-2027-29",
-          "source": "Gulf Times"
-        },
-        {
-          "title": "Triathlon World Tour Moves to Single-Day T50 World Championship",
-          "snippet": "",
-          "url": "https://www.slowtwitch.com/triathlon/triathlon-world-tour-moves-to-single-day-t50-world-championship/",
-          "source": "Slowtwitch News"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "burundi",
-      "trafficCount": "2000+",
-      "pubDate": "Thu, 24 Dec 2026 23:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9m7xctv28fwaqzGqI70gQgh2VjVGONZD7VeUWA6vgh6tk4MYufQ6S003-EqQ",
-      "pictureSource": "Actualite.cd",
-      "relatedSearch": [
-        {
-          "title": "Hauts plateaux d'Uvira : Noël sous le feu, l’armée et le FRN s’affrontent dans deux villages",
-          "snippet": "",
-          "url": "https://actualite.cd/2026/12/25/hauts-plateaux-duvira-noel-sous-le-feu-larmee-et-le-frn-saffrontent-dans-deux-villages",
-          "source": "Actualite.cd"
-        },
-        {
-          "title": "RDC : À Uvira, la crainte des combats éclipse les fêtes de Noël ",
-          "snippet": "",
-          "url": "https://fr.africanews.com/2026/12/25/rdc-a-uvira-la-crainte-des-combats-eclipse-les-fetes-de-noel/",
-          "source": "Africanews"
-        },
-        {
-          "title": "Sud-kivu : 12 civils tués par le FRN à Sange (Armée)",
-          "snippet": "",
-          "url": "https://7sur7.cd/2026/12/24/sud-kivu-12-civils-tues-par-le-frn-sange-armee",
-          "source": "7Sur7.cd"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "florentino pérez",
-      "trafficCount": "100+",
-      "pubDate": "Thu, 24 Dec 2026 23:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBnrPQkfMEx5QL9XTpxCfzm3hDUcqY6UZgW7unC1UYefTxxKVW0OedafSJlIM",
-      "pictureSource": "The Objective",
-      "relatedSearch": [
-        {
-          "title": "Enrique Riquelme, el empresario que desafió a Florentino y que quiere conquistar América",
-          "snippet": "",
-          "url": "https://theobjective.com/economia/2026-12-26/enrique-riquelme-empresario-desafio-florentino-america/",
-          "source": "The Objective"
-        },
-        {
-          "title": "Endrick, Mourinho y la ventana de enero",
-          "snippet": "",
-          "url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/22/endrick-mourinho-ventana-enero.html",
-          "source": "MARCA"
-        },
-        {
-          "title": "El Real Madrid bloquea el fichaje: el nuevo plan del Milan por Endrick",
-          "snippet": "",
-          "url": "https://onefootball.com/es/noticias/el-real-madrid-bloquea-el-fichaje-el-nuevo-plan-del-milan-por-endrick-44021577",
-          "source": "OneFootball"
+          "url": "https://www.soapcentral.com/entertainment/marjorie-taylor-greene-calls-trump-trojan-horse-outlining-republicans-2028-challenges",
+          "source": "Soap Central"
         }
       ],
       "link": "https://imtaqin.id/"

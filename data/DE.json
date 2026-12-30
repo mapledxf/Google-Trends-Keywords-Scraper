@@ -1,276 +1,282 @@
 {
-  "lastUpdate": "2026-12-30 03:04:19",
+  "lastUpdate": "2026-12-30 10:33:13",
   "data": [
     {
-      "title": "nato",
-      "trafficCount": "10000+",
-      "pubDate": "Tue, 29 Dec 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREL3UbP6Q62NjLH31oW2qV1SO6_idnot2oyIlcyyI2ZLxRfSC6txpCivjn91Q",
-      "pictureSource": "WELT",
+      "title": "dortmund",
+      "trafficCount": "1000+",
+      "pubDate": "Wed, 30 Dec 2026 02:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6xs7GPThL66kX4VMwGE3PUsoq6zmrZIVl8eIxwHpJskTQKXBKHq22csprdRQ",
+      "pictureSource": "WDR",
       "relatedSearch": [
         {
-          "title": "„Der Krieg schwappt in unsere unmittelbare Nähe über“ – und die Nato tut sich schwer",
+          "title": "Wieder eine Explosion in NRW: Pizzeria vor Dortmunder Nordstadt beschädigt",
           "snippet": "",
-          "url": "https://www.welt.de/politik/ausland/plus6b254c814a81c74d09009d85/ostflanke-der-krieg-schwappt-in-unsere-unmittelbare-naehe-ueber-und-die-nato-tut-sich-schwer.html",
-          "source": "WELT"
+          "url": "https://www1.wdr.de/nrw/dortmund/explosion-dortmund-nordstadt-pizzeria-100.html",
+          "source": "WDR"
         },
         {
-          "title": "Kommentar: Russischer Marschflugkörper in Finnland – Putin testet die Nato - Meinung - SZ.de",
+          "title": "Böller-Explosion sprengt Fensterfront einer Pizzeria in Dortmund Polizei und THW im Einsatz",
           "snippet": "",
-          "url": "https://www.sueddeutsche.de/meinung/russland-finnland-nato-abschreckung-usa-kommentar-li.3601838",
+          "url": "https://www.ruhrnachrichten.de/dortmund/boellerexplosion-sprengt-fensterglas-pizzeria-dortmund-polizei-ermittelt-thw-w1293593-2002355553/",
+          "source": "Ruhr Nachrichten"
+        },
+        {
+          "title": "POL-DO: Explosion in der Westerbleichstraße entglast Gebäudefront",
+          "snippet": "",
+          "url": "https://www.presseportal.de/blaulicht/pm/4971/6418220",
+          "source": "Presseportal"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "asyl",
+      "trafficCount": "200+",
+      "pubDate": "Wed, 30 Dec 2026 02:20:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSY5z300XdcSEvBG_R-gbG2EgGxbB0byE4f0Q5r9_tOsNV2EnDEsBaTNNnVYWA",
+      "pictureSource": "tagesschau.de",
+      "relatedSearch": [
+        {
+          "title": "Nordrhein-Westfalen: Warum es weniger Asylanträge in NRW gibt",
+          "snippet": "",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-deutlicher-rueckgang-warum-es-weniger-asylantraege-in-nrw-gibt-100.html",
+          "source": "tagesschau.de"
+        },
+        {
+          "title": "Asylbewerberlage in NRW - Zahl der Asylanträge um fast 40 Prozent geschrumpft - Politik - SZ.de",
+          "snippet": "",
+          "url": "https://www.sueddeutsche.de/politik/asylbewerberlage-in-nrw-zahl-der-asylantraege-um-fast-40-prozent-geschrumpft-dpa.urn-newsml-dpa-com-20090101-261229-930-212215",
           "source": "SZ.de"
         },
         {
-          "title": "\"Nato muss bereit sein, Flugkörper aktiv zu zerstören\"",
+          "title": "Zahl der Asylanträge in NRW: So ist die Lage zum Jahreswechsel",
           "snippet": "",
-          "url": "https://www.n-tv.de/mediathek/videos/politik/Nato-muss-bereit-sein-Flugkoerper-aktiv-zu-zerstoeren-id31681032.html",
+          "url": "https://www.tag24.de/nachrichten/politik/deutschland/innenpolitik/fluechtlingspolitik/zahl-der-asylantraege-in-nrw-so-ist-die-lage-zum-jahreswechsel-3560567",
+          "source": "TAG24"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "neujahr",
+      "trafficCount": "200+",
+      "pubDate": "Wed, 30 Dec 2026 02:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6ktDMRTcrU7ZKPLGtosumaSxGp8NLFAkQQJxce38z2nFLAGeNh4fggZ3CyQ4",
+      "pictureSource": "WetterOnline",
+      "relatedSearch": [
+        {
+          "title": "WetterTicker: An Neujahr kurz mal winterlicher",
+          "snippet": "",
+          "url": "https://www.wetteronline.de/wetterticker/wetterticker-an-neujahr-kurz-mal-winterlicher--e41123ca-be06-4289-aa14-f9d6c1ef8471",
+          "source": "WetterOnline"
+        },
+        {
+          "title": "Baden-Württemberg: Silvester-Wetter 2026: Das sind die Aussichten für Baden-Württemberg",
+          "snippet": "",
+          "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-silvester-wetter-2026-das-sind-die-aussichten-fuer-baden-wuerttemberg-100.html",
+          "source": "tagesschau.de"
+        },
+        {
+          "title": "Wind, Regen und Matsch zu Silvester: Sturmtief trifft Deutschland zum Jahreswechsel",
+          "snippet": "",
+          "url": "https://www.bild.de/news/inland/wind-regen-und-matsch-zu-silvester-sturmtief-trifft-deutschland-zum-jahreswechsel-6b34b13ea11b8fcd3184e829",
+          "source": "BILD"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "nick woltemade",
+      "trafficCount": "2000+",
+      "pubDate": "Wed, 30 Dec 2026 02:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8THNTXfr2ixtq1tB17bY0MJJpO9-RwKWURl7coKS8OQNx3kVSkStwzg2u-nA",
+      "pictureSource": "SPORT1",
+      "relatedSearch": [
+        {
+          "title": "„Jetzt wird anders geredet“: Woltemade schlägt gegen Kritiker zurück",
+          "snippet": "",
+          "url": "https://www.sport1.de/news/internationaler-fussball/serie-a/2026/12/woltemade-will-bei-juventus-turin-bleiben",
+          "source": "SPORT1"
+        },
+        {
+          "title": "Nick Woltemade verkündet Transfer-Wunsch",
+          "snippet": "",
+          "url": "https://www.fussballtransfers.com/a5261628023238900910-woltemade-verkuendet-transfer-wunsch",
+          "source": "Fussball Transfers"
+        },
+        {
+          "title": "Woltemade benennt Ziele - und zieht einen Undav-Vergleich",
+          "snippet": "",
+          "url": "https://www.kicker.de/woltemade-benennt-ziele-und-zieht-einen-undav-vergleich-1284958/artikel",
+          "source": "Kicker"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "schadstoff",
+      "trafficCount": "100+",
+      "pubDate": "Wed, 30 Dec 2026 02:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa0RlKjRAlGGupy-Rg86XmrFTnqwLsBj34RjxDM9iOIwVkiC5B9VwyAiHaleA",
+      "pictureSource": "oekotest.de",
+      "relatedSearch": [
+        {
+          "title": "Schon gewusst? Diese 5 Lebensmittel sind oft mit PFAS belastet",
+          "snippet": "",
+          "url": "https://www.oekotest.de/essen-trinken/schon-gewusst-diese-5-lebensmittel-sind-oft-mit-pfas-belastet_602482_1.html",
+          "source": "oekotest.de"
+        },
+        {
+          "title": "Öko-Test findet Ewigkeitschemikalien in allen geprüften Weizenprodukten",
+          "snippet": "",
+          "url": "https://web.de/magazine/ratgeber/essen-trinken/oeko-test-ewigkeitschemikalien-geprueften-weizenprodukten-43098498",
+          "source": "WEB.DE"
+        },
+        {
+          "title": "„Alarmierend“: Öko-Test findet „Ewigkeitschemikalie“ in etlichen Supermarkt-Artikeln",
+          "snippet": "",
+          "url": "https://www.merkur.de/verbraucher/oeko-test-ewigkeitschemikalie-tfa-in-41-weizenprodukten-supermarkt-94658715.html",
+          "source": "Merkur.de"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "könig charles iii.",
+      "trafficCount": "5000+",
+      "pubDate": "Wed, 30 Dec 2026 02:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfVGeZPxQVvyE_VILMtj97AJWvzUe6kkFT9VJ5x-BBTYb15zLaX7lb-ro_Nbc",
+      "pictureSource": "STERN.de",
+      "relatedSearch": [
+        {
+          "title": "Dieser Royal ist neben König Charles am häufigsten zu sehen",
+          "snippet": "",
+          "url": "https://www.stern.de/lifestyle/leute/koenig-charles--dieser-royal-ist-am-haeufigsten-zu-sehen-38757320.html",
+          "source": "STERN.de"
+        },
+        {
+          "title": "Trotz Krebserkrankung! König Charles lässt die anderen britischen Royals im Fleiß-Ranking alt aussehen",
+          "snippet": "",
+          "url": "https://www.rtl.de/unterhaltung/royals/koenig-charles-iii-laesst-seine-schwester-im-fleiss-ranking-alt-aussehen-id31689075.html",
+          "source": "RTL.de"
+        },
+        {
+          "title": "Das ist der fleissigste britische Royal",
+          "snippet": "",
+          "url": "https://www.nau.ch/people/welt/das-ist-der-fleissigste-britische-royal-67220049",
+          "source": "Nau.ch"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "bvb news",
+      "trafficCount": "2000+",
+      "pubDate": "Wed, 30 Dec 2026 02:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPUKZYmK7uwrd-N6lwCk7-rIXGTl52gwEmE24jFOaiZ03p6NmSFppQknxi3jo",
+      "pictureSource": "Sport.de",
+      "relatedSearch": [
+        {
+          "title": "Transfer-Ticker: Schlotterbeck-Hammer im Winter möglich",
+          "snippet": "",
+          "url": "https://www.sport.de/news/ne17575308/transfer-ticker-schlotterbeck-hammer-im-winter-moeglich---bvb-koennte-weich-werden/",
+          "source": "Sport.de"
+        },
+        {
+          "title": "Manchester United beschäftigt sich wohl mit Transfer von BVB-Star Nico Schlotterbeck",
+          "snippet": "",
+          "url": "https://www.sport1.de/news/transfermarkt/2026/12/manchester-united-beschaeftigt-sich-wohl-mit-transfer-von-bvb-star-nico-schlotterbeck",
+          "source": "SPORT1"
+        },
+        {
+          "title": "BVB-Abgang von Nico Schlotterbeck: Jetzt spricht Fabrizio Romano",
+          "snippet": "",
+          "url": "https://www.ruhr24.de/bvb/bvb-transfer-news-nico-schlotterbeck-vertrag-manchester-united-fabrizio-romano-borussia-dortmund-94656336.html",
+          "source": "RUHR24"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "stefan effenberg",
+      "trafficCount": "200+",
+      "pubDate": "Wed, 30 Dec 2026 01:50:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSe0MDtGNilwkbN0Z8_fnbE8o_aVeQAxk13mj7N5PvqpoUuyoBPQG-l95TjVA",
+      "pictureSource": "FOCUS online",
+      "relatedSearch": [
+        {
+          "title": "Effenberg ist „irritiert“, wie lange Jamal Musiala schon wieder ausfällt",
+          "snippet": "",
+          "url": "https://www.focus.de/sport/fussball/effenberg-ist-irritiert-wie-lange-jamal-musiala-schon-wieder-ausfaellt_ce3ea694-c6d5-40a5-948a-bc841a574e5e.html",
+          "source": "FOCUS online"
+        },
+        {
+          "title": "Musiala-Ausfall wirft bei Effenberg Fragen auf",
+          "snippet": "",
+          "url": "https://www.merkur.de/sport/fc-bayern/fc-bayern-musiala-ausfall-irritiert-stefan-effenberg-94658576.html",
+          "source": "Merkur.de"
+        },
+        {
+          "title": "\"Weckruf\" für ganzen Fußball - was für Effenberg von 2026 bleibt",
+          "snippet": "",
+          "url": "https://www.n-tv.de/sport/der_sport_tag/Weckruf-fuer-ganzen-Fussball-was-fuer-Effenberg-von-2026-bleibt-id31683112.html",
           "source": "n-tv.de"
         }
       ],
       "link": "https://imtaqin.id/"
     },
     {
-      "title": "mavericks – heat",
-      "trafficCount": "100+",
-      "pubDate": "Tue, 29 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlPqAsHaNX7yzFguJSZWf_llAYw9n-dIKt-ubdV1pRqRqAEXDI4mnL5z-9ARg",
-      "pictureSource": "Mavs Moneyball",
-      "relatedSearch": [
-        {
-          "title": "3 thoughts ahead of the Mavericks’ spicy home matchup against the Miami Heat",
-          "snippet": "",
-          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/65014/mavericks-vs-heat-preview-dallas-hosts-miami-looks-to-extend-four-game-win-streak-cooper-flagg-giannis-antetokounmpo",
-          "source": "Mavs Moneyball"
-        },
-        {
-          "title": "Fanatics Sportsbook promo code FOXNEWS unlocks $1000 FanCash bonus for Lakers vs Rockets",
-          "snippet": "",
-          "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-bonus-lakers-vs-rockets",
-          "source": "Fox News"
-        },
-        {
-          "title": "【NBA HIGHLIGHTS】++ Dallas vs Miami: Top Plays and Big Moments",
-          "snippet": "",
-          "url": "https://steady.page/en/live-sports-tv/posts/33bb9f36-73b0-4a38-a561-d25f4a6ef36b",
-          "source": "Steady"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "cathie wood",
+      "title": "digitale brieftasche",
       "trafficCount": "200+",
-      "pubDate": "Tue, 29 Dec 2026 17:40:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-nNcnIU5LR4H8ciz_TGJ6vqYPqMp5pWYnr0qfQ_OmbvqGQ2cjTXRRMGE12Lg",
-      "pictureSource": "Yahoo Finance",
+      "pubDate": "Wed, 30 Dec 2026 01:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjEIZfqLOSwBoyjNTIcV-Mhvr5SW3qbDQj_1k2-ZUN-hoVOYM5UlpK9mNu_8E",
+      "pictureSource": "Spiegel",
       "relatedSearch": [
         {
-          "title": "Cathie Wood Bet $5 Million on Herself at an Age When Most Americans Are Planning for Retirement",
+          "title": "d-you«: Amtliche Ausweis-App kann zum Start keine Konten eröffnen",
           "snippet": "",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bet-5-million-220716447.html",
-          "source": "Yahoo Finance"
+          "url": "https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen-a-43b30a21-2167-4511-a9ad-453ba988452c",
+          "source": "Spiegel"
         },
         {
-          "title": "Cathie Wood was 57 and could have retired — instead she put $5 million of her savings into a new firm",
+          "title": "„d-you“: Neue Ausweis-App soll am 2. Januar starten – doch ein Konto eröffnen können Sie damit nicht",
           "snippet": "",
-          "url": "https://moneywise.com/investing/investing-basics/cathie-wood-ark-invest-5-million-savings-retirement",
-          "source": "Investor Junkie"
+          "url": "https://www.welt.de/wirtschaft/article6b34c747a11b8fcd3184e9c2/d-you-neue-ausweis-app-soll-am-2-januar-starten-doch-ein-konto-eroeffnen-koennen-sie-damit-nicht.html",
+          "source": "WELT"
         },
         {
-          "title": "Cathie Wood Bet $5 Million on Herself at an Age When Most Americans Are Planning for Retirement",
+          "title": "Sicherheitslücken bei digitaler Brieftasche D-You Zieht Wildbergers Ministerium noch die Reißleine?",
           "snippet": "",
-          "url": "https://247wallst.com/investing/2026/12/29/cathie-wood-bet-5-million-on-herself-at-an-age-when-most-americans-are-planning-for-retirement/",
-          "source": "24/7 Wall St."
+          "url": "https://www.tagesspiegel.de/wirtschaft/sicherheitslucken-bei-digitaler-brieftasche-d-you-zieht-wildbergers-ministerium-noch-die-reissleine-16462142.html",
+          "source": "Tagesspiegel"
         }
       ],
       "link": "https://imtaqin.id/"
     },
     {
-      "title": "f",
-      "trafficCount": "200+",
-      "pubDate": "Tue, 29 Dec 2026 17:30:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQunhfekG43Bl80iqRVcwV5P4uRUMgczYIsz8HukbyNJHTQt9Qm5CFDUt0SJj8",
-      "pictureSource": "ABC15 Arizona",
-      "relatedSearch": [
-        {
-          "title": "Aircraft assigned to Arizona National Guard's 162nd Wing involved in incident near Tucson",
-          "snippet": "",
-          "url": "https://www.abc15.com/news/state/aircraft-assigned-to-arizona-national-guards-162nd-wing-involved-in-incident-near-tucson",
-          "source": "ABC15 Arizona"
-        },
-        {
-          "title": "Two military jets catch fire after colliding on the ground at Tucson International Airport",
-          "snippet": "",
-          "url": "https://www.kcci.com/article/two-military-jets-fire-colliding-tucson-international-airport/74814314",
-          "source": "KCCI"
-        },
-        {
-          "title": "2 F-16 fighter jets assigned to Arizona Air National Guard base collide on tarmac: Officials",
-          "snippet": "",
-          "url": "https://abcnews.com/US/2-16-fighter-jets-collide-tarmac-arizona-air/story?id=139244460",
-          "source": "ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "hornets – magic",
+      "title": "welpe",
       "trafficCount": "500+",
-      "pubDate": "Tue, 29 Dec 2026 16:10:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdeifZveuqgepyrDpAMGqfMPHgs6vrmm6fbuavtOb7TPvJGqBVe4W7b44GspE",
-      "pictureSource": "Steady",
+      "pubDate": "Wed, 30 Dec 2026 01:50:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPNgP_Pc5U1BbIP8jzFlhpzqpBrT3siiecfEkDKiO-TjDE10eXFw0s4UT6chg",
+      "pictureSource": "DIE ZEIT",
       "relatedSearch": [
         {
-          "title": "~^[LIVE-FREE]** Orlando Magic vs Charlotte Hornets Live Free NBA 2026",
+          "title": "Vatikan: Neuer Hundewelpe ist kein persönliches Haustier von Papst Leo",
           "snippet": "",
-          "url": "https://steady.page/en/a53468b0-55f1-473f-8719-36fdfcd5dae0/posts/a9d97897-517d-4a30-914f-23fb454345ef/",
-          "source": "Steady"
+          "url": "https://www.zeit.de/video/2026-12/vatikan-neuer-hundewelpe-ist-kein-persoenliches-haustier-von-papst-leo",
+          "source": "DIE ZEIT"
         },
         {
-          "title": "Naz Reid Listed as Probable for Tuesday - NBA News | Fantasy Basketball",
+          "title": "Sieben Menschen kümmern sich um diesen kleinen Papst-Welpen",
           "snippet": "",
-          "url": "https://www.rotoballer.com/player-news/naz-reid-listed-as-probable-for-tuesday/2033579",
-          "source": "RotoBaller"
+          "url": "https://www.bild.de/news/ausland/sieben-menschen-kuemmern-sich-um-diesen-kleinen-papst-welpen-6b33a4dfa11b8fcd3184d892",
+          "source": "BILD"
         },
         {
-          "title": "White, Diabate & Reid's status for Magic-Hornets: Injuries, Odds, How to Watch & Starters",
+          "title": "Welpe im Vatikan: Dieser Hund stiehlt dem Papst die Chow",
           "snippet": "",
-          "url": "https://sports.yahoo.com/nba/articles/white-diabate-reids-status-magic-135535422.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "australia vs new zealand",
-      "trafficCount": "200+",
-      "pubDate": "Tue, 29 Dec 2026 15:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRF8ZMML-CQQpsj2IQNEnm_ygVlMrXDf-ZH7QZ2vmQLD_38gI3UxuV15RRGBls",
-      "pictureSource": "The Guardian",
-      "relatedSearch": [
-        {
-          "title": "Australia v New Zealand: third men’s Test, day five – live",
-          "snippet": "",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Smith gets Smith as New Zealand chip away, Australia edge lead to 177",
-          "snippet": "",
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-report",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Smith weathers Kiwi heat to hold key to Aussie Test fortunes",
-          "snippet": "",
-          "url": "https://www.cricket.com.au/news/4628897/match-report-day-four-australia-v-new-zealand-test-series-mcg-stats-highlights-latest-news-head-smith-blundell",
-          "source": "cricket.com.au"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "al pacino",
-      "trafficCount": "200+",
-      "pubDate": "Tue, 29 Dec 2026 15:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT65OZ6ax3-niEn8wFR4eTdGoR_tRzh4QwHd5zjQTW6EfcOTc8wAuWH40p_bBM",
-      "pictureSource": "Yahoo",
-      "relatedSearch": [
-        {
-          "title": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
-          "snippet": "",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/al-pacino-10-10-80s-021517797.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Scarface Leaves Netflix on Dec. 31: Al Pacino's Crime Classic",
-          "snippet": "",
-          "url": "https://fanboydestroy.com/games/scarface-leaving-netflix-december-31-al-pacino/",
-          "source": "destroy all fanboys!"
-        },
-        {
-          "title": "Netflix Says Goodbye to 1 of the Greatest Gangster Movies of All Time",
-          "snippet": "",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/netflix-says-goodbye-1-greatest-025822711.html",
-          "source": "Yahoo"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "bmw rückrufaktion brandgefahr",
-      "trafficCount": "10000+",
-      "pubDate": "Tue, 29 Dec 2026 15:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_DvPcuoCrBOjufdfEVtoCXA-LNeVzVnG9wKpS_uTSZy0-JUMhsaNTXprlxQE",
-      "pictureSource": "T-Online",
-      "relatedSearch": [
-        {
-          "title": "Tausenden BMW droht Stilllegung wegen Brandrisiko",
-          "snippet": "",
-          "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101596042/bmw-zurueckgerufen-brandrisiko-bei-diesen-modellen-droht-die-stilllegung.html",
-          "source": "T-Online"
-        },
-        {
-          "title": "Brandgefahr bei Tausenden Autos: BMW-Fahrern droht im Januar die Zwangsstilllegung",
-          "snippet": "",
-          "url": "https://www.chip.de/news/auto-fahrrad/brandgefahr-bei-tausenden-autos-bmw-fahrern-droht-im-januar-die-zwangsstilllegung_e5665394-a6ce-4242-a574-df124fbf9689.html",
-          "source": "CHIP"
-        },
-        {
-          "title": "Brandgefahr beim BMW: So prüfen Sie den Rückruf für Ihr Auto",
-          "snippet": "",
-          "url": "https://www.swp.de/panorama/brandgefahr-beim-bmw-so-pruefen-sie-den-rueckruf-fuer-ihr-auto-mke-79902872.html",
-          "source": "swp.de"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "sharon stone",
-      "trafficCount": "200+",
-      "pubDate": "Tue, 29 Dec 2026 15:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoCgS2e6AcY1B5SS3w2EoanTKI_R-2y_g5-pFVr-3i2bzC4aAieP1cAYEOzsk",
-      "pictureSource": "Collider",
-      "relatedSearch": [
-        {
-          "title": "Sharon Stone’s Very (Very) R-Rated Thriller Is Finally Coming to Paramount+",
-          "snippet": "",
-          "url": "https://collider.com/basic-instinct-streaming-release-date-paramount-plus-january-2027/",
-          "source": "Collider"
-        },
-        {
-          "title": "Sharon Stone’s Relaxed Turtleneck Proves Loose Knits Can Be More Flattering Than Fitted Styles",
-          "snippet": "",
-          "url": "https://shopping.yahoo.com/style/clothing/articles/sharon-stone-relaxed-turtleneck-proves-231537314.html",
-          "source": "Yahoo"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "james bond stirb an einem anderen tag",
-      "trafficCount": "500+",
-      "pubDate": "Tue, 29 Dec 2026 14:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTslCt6KE2g_r6qGTNBrzlyhSdUZhL7uftdfPbX4YhEyp_pJxeZVvSZk1e5k7g",
-      "pictureSource": "TV Movie",
-      "relatedSearch": [
-        {
-          "title": "James Bond 007: Stirb an einem anderen Tag am 29. Dezember 2026 um 23:00 Uhr auf ZDF",
-          "snippet": "",
-          "url": "https://www.tvmovie.de/tv/james-bond-007-stirb-an-einem-anderen-tag-epg-240728091",
-          "source": "TV Movie"
-        },
-        {
-          "title": "James Bond heute im ZDF: Wie Brosnans überraschender Abschied zur Hommage an 40 Jahre Bond wurde",
-          "snippet": "",
-          "url": "https://www.insidebw.de/james-bond-heute-im-zdf-wie-brosnans-ueberraschender-abschied-zur-hommage-an-40-jahre-bond-wurde",
-          "source": "insideBW.de"
-        },
-        {
-          "title": "\"James Bond 007 - Stirb an einem anderen Tag\" im ZDF: Pierce Brosnan jagt einen Schurken",
-          "snippet": "",
-          "url": "https://www.spielfilm.de/news/105457/james-bond-007-stirb-an-einem-anderen-tag-im-zdf-pierce-brosnan-jagt-einen-schurken",
-          "source": "Spielfilm.de"
+          "url": "https://www.spiegel.de/panorama/welpe-im-vatikan-dieser-hund-stiehlt-dem-papst-die-chow-a-2e32884f-f320-4cdf-8e61-10534864f087",
+          "source": "Spiegel"
         }
       ],
       "link": "https://imtaqin.id/"

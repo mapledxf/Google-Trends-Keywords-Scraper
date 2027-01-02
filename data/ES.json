@@ -1,282 +1,263 @@
 {
-  "lastUpdate": "2027-01-02 09:09:24",
+  "lastUpdate": "2027-01-02 16:11:49",
   "data": [
     {
-      "title": "gordon ramsay",
-      "trafficCount": "100+",
-      "pubDate": "Sat, 2 Jan 2027 00:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXqQMRs08gCQIMN_VodJ2VTHaso79duauAxS3Y9WubAMuDz5dZIrMwcIl2mgc",
+      "title": "miniserie",
+      "trafficCount": "1000+",
+      "pubDate": "Sat, 2 Jan 2027 08:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5BHeVB0gVL6mPtvHXitWo_lJ8F6PefNFyN1THAuADPkXUtKAsJQNKdK8gn0w",
+      "pictureSource": "Collider",
+      "relatedSearch": [
+        {
+          "title": "43 Years Later, This World War II Miniseries Is Still a Masterpiece From Start to Finish",
+          "snippet": "",
+          "url": "https://collider.com/the-winds-of-war-abc-ww2-miniseries-masterpiece/",
+          "source": "Collider"
+        },
+        {
+          "title": "‘La tierra del pecado’ y ‘Blue Lights’: violencia rural y urbana",
+          "snippet": "",
+          "url": "https://elpais.com/television/series/2026-12-23/la-tierra-del-pecado-y-blue-lights-violencia-rural-y-urbana.html",
+          "source": "EL PAÍS"
+        },
+        {
+          "title": "La nueva miniserie de suspense de Netflix solo tiene 5 episodios y es sencillamente adictiva. Un thriller nórdico lleno de secretos y giros oscuros",
+          "snippet": "",
+          "url": "https://www.espinof.com/criticas/miniserie-suspense-5-episodios-netflix-que-te-mantendra-enganchado-toda-noche-thriller-nordico-lleno-secretos-giros-oscuros",
+          "source": "Espinof"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "falsificación",
+      "trafficCount": "200+",
+      "pubDate": "Sat, 2 Jan 2027 07:50:00 -0800",
+      "picture": "",
+      "pictureSource": "",
+      "relatedSearch": [],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "tommy lee jones",
+      "trafficCount": "200+",
+      "pubDate": "Sat, 2 Jan 2027 07:40:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFtwDDw3Txh6EVcaSBfl1Z6viG1GoY8Vg8eshCCdhhJt7FpVcq3yoQNSQNp7I",
+      "pictureSource": "Collider",
+      "relatedSearch": [
+        {
+          "title": "Tommy Lee Jones’ 130-Minute Masterpiece Thriller Is Officially a Streaming Hit Again",
+          "snippet": "",
+          "url": "https://collider.com/tommy-lee-jones-the-fugitive-streaming-hit-amc-plus-january-2027/",
+          "source": "Collider"
+        },
+        {
+          "title": "Harrison Ford’s 33-Year-Old Near-Perfect Conspiracy Action Thriller Is a Free Streaming Hit",
+          "snippet": "",
+          "url": "https://comicbook.com/movies/news/harrison-fords-33-year-old-near-perfect-conspiracy-action-thriller-is-a-free-streaming-hit/",
+          "source": "ComicBook.com"
+        },
+        {
+          "title": "Harrison Ford's Action Thriller Remake of a 63-Year-Old TV Classic Is a Free Streaming Hit",
+          "snippet": "",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/harrison-fords-action-thriller-remake-030028687.html",
+          "source": "Yahoo"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "serie a",
+      "trafficCount": "2000+",
+      "pubDate": "Sat, 2 Jan 2027 07:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkPwpZ2KZOENaUMCZfkp-RY58YGZk1b3epxLL_kTZYNNpfOImX_FD9pWWp6Ow",
+      "pictureSource": "La Gazzetta dello Sport",
+      "relatedSearch": [
+        {
+          "title": "Tracollo Lazio, la Viola ne fa 5: Pellegrino show, Gattuso ko. Inter, Milan e Roma possono accorciare",
+          "snippet": "",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/02-01-2027/fiorentina-lazio-live-risultato-e-gol-in-diretta-serie-a.shtml",
+          "source": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "Fiorentina-Lazio diretta Serie A: segui la partita di oggi tra Vanoli e Gattuso",
+          "snippet": "",
+          "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2027/01/02-153627258/fiorentina-lazio_diretta_serie_a_contestazione_al_franchi_segui_la_partita_di_oggi_tra_vanoli_e_gattuso",
+          "source": "Corriere dello Sport"
+        },
+        {
+          "title": "Vanoli: \"Mastantuono? È un caso chiuso! La contestazione dei tifosi e perché non gioca Pongracic\"",
+          "snippet": "",
+          "url": "https://www.sosfanta.com/squadra/fiorentina/vanoli-mastantuono-caso-chiuso-la-contestazione-dei-tifosi-perche-non-gioca-pongracic-fantacalcio/",
+          "source": "SOS Fanta"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "girona fc",
+      "trafficCount": "1000+",
+      "pubDate": "Sat, 2 Jan 2027 07:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx7-8aXlOe1ccOmMNjfRmdR1XZSHuNFUXtz8M361zFiphb_5p-58Azl4sMnW8",
+      "pictureSource": "OneFootball",
+      "relatedSearch": [
+        {
+          "title": "Catalan derby at Montilivi",
+          "snippet": "",
+          "url": "https://onefootball.com/en/news/catalan-derby-at-montilivi-44057916",
+          "source": "OneFootball"
+        },
+        {
+          "title": "Girona vs Sabadell Prediction: Score, Form & Stats (2 Jan)",
+          "snippet": "",
+          "url": "https://www.footboom1.com/en/news/football/1763259087-girona-vs-sabadell-prediction",
+          "source": "Footboom"
+        },
+        {
+          "title": "La Liga 2 News: Girona FC vs CE Sabadell Confirmed Line-ups",
+          "snippet": "",
+          "url": "https://footballpredictions.net/girona-v-sabadell-team-news-confirmed-lineups",
+          "source": "FootballPredictions.NET"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "raúl fernández",
+      "trafficCount": "500+",
+      "pubDate": "Sat, 2 Jan 2027 07:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGxUHZoVKvVHo-TxjZ07l5s_MpnaUW77G2cx5OR0lFpspXiKl6oHLkabP_4Cg",
+      "pictureSource": "GPOne.com",
+      "relatedSearch": [
+        {
+          "title": "MotoGP, Francesco Guidotti: \"Fernandez turned down Ducati's first offer\"",
+          "snippet": "",
+          "url": "https://www.gpone.com/en/2026/12/29/motogp/francesco-guidotti-fernandez-turned-down-ducatis-first-offer.html",
+          "source": "GPOne.com"
+        },
+        {
+          "title": "Pedro Acosta on joining Ducati: “Thank you very much for your trust and this opportunity!”",
+          "snippet": "",
+          "url": "https://www.speedweek.com/en/a/motogp/pedro-acosta-ducati-thanks-trust",
+          "source": "SPEEDWEEK.com"
+        },
+        {
+          "title": "Fernández offered to pay exit fee to leave Trackhouse, team boss reveals",
+          "snippet": "",
+          "url": "https://grandepremio.com/en/motogp/fernandez-offered-to-pay-exit-fee-to-leave-trackhouse-team-boss-reveals/",
+          "source": "Grande Prêmio"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "j.k. rowling",
+      "trafficCount": "1000+",
+      "pubDate": "Sat, 2 Jan 2027 07:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnD3cLu7ZA7cxMTwxCycPXyhUApvq7uItk0Z-E1h4z13Pw88M8vB5btPmNAng",
+      "pictureSource": "The New York Times",
+      "relatedSearch": [
+        {
+          "title": "Opinion | J.K. Rowling, Her Books and Her Beliefs",
+          "snippet": "",
+          "url": "https://www.nytimes.com/2027/01/01/opinion/rowling-trans-rights.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Opinion | The magical thinking of J.K. Rowling’s critics",
+          "snippet": "",
+          "url": "https://www.washingtonpost.com/opinions/2027/01/01/jk-rowling-harry-potter-magic-thinking-critics/",
+          "source": "The Washington Post"
+        },
+        {
+          "title": "J.K. Rowling shares shocking response to LGBTQ parody account amid ‘Harry Potter’ premiere",
+          "snippet": "",
+          "url": "https://ew.com/j-k-rowling-has-shocking-exchange-with-lgbt-parody-account-amid-harry-potter-premiere-12417901",
+          "source": "Entertainment Weekly"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "ashley judd",
+      "trafficCount": "500+",
+      "pubDate": "Sat, 2 Jan 2027 07:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNp5RYFRNn6W0YRf1uHcmEqmVGCUNm2aFUD2ndoJ22CU1PXTaU-3NpJQ4PeJE",
+      "pictureSource": "Newser",
+      "relatedSearch": [
+        {
+          "title": "Ashley Judd Marks 20 Years of Sobriety, Recovery",
+          "snippet": "",
+          "url": "https://www.newser.com/story/402534/ashley-judd-celebrates-20-years-of-sobriety.html",
+          "source": "Newser"
+        },
+        {
+          "title": "Ashley Judd Reveals 20-Year Battle With Alcoholism and Self-Harm in Emotional Year-End Message",
+          "snippet": "",
+          "url": "https://www.jubileecast.com/articles/42439/20261230/ashley-judd-reveals-20-year-battle-with-alcoholism-and-self-harm-in-emotional-year-end-message.htm",
+          "source": "JubileeCast"
+        },
+        {
+          "title": "Ashley Judd shares deeply personal update on the 'family disease' she's fought for 20 years",
+          "snippet": "",
+          "url": "https://www.hellomagazine.com/celebrities/943833/ashley-judd-20-year-sobriety-reveal/",
+          "source": "HELLO!"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "gracie abrams",
+      "trafficCount": "1000+",
+      "pubDate": "Sat, 2 Jan 2027 07:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFDW2-fp-UKu6YB-C1q_IE5PaKhLPRk8qDvdKe-O17ANs4u0jJd2kRzndVWPQ",
       "pictureSource": "Daily Mail",
       "relatedSearch": [
         {
-          "title": "Adam Peaty wishes new mum Holly Ramsay a happy 27th birthday as he shares pictures of their baby girl",
+          "title": "Gracie Abrams and Paul Mescal are engaged! Singer shows off sparkling ring after Christmas proposal",
           "snippet": "",
-          "url": "https://www.dailymail.com/tvshowbiz/article-16405323/Adam-Peaty-mum-Holly-Ramsay-happy-birthday.html",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16407117/Gracie-Abrams-Paul-Mescal-engaged-ring.html",
           "source": "Daily Mail"
         },
         {
-          "title": "Gordon Ramsay's daughter shared personal photos from her newborn's first Christmas celebration",
+          "title": "Gracie Abrams announces engagement to Paul Mescal",
           "snippet": "",
-          "url": "https://my.ua/en/news/cluster/2026-12-27-donka-gordona-ramzi-podililasia-osobistimi-fotografiiami-zi-sviatkuvannia-pershogo-rizdva-yiyi-novonarodzhenoyi-ditini/f5b8b7b4-eaa1-bd17-6cdd-4788ef3f1a12",
-          "source": "MY.UA"
+          "url": "https://www.itv.com/news/2027-01-02/gracie-abrams-announces-engagement-to-paul-mescal",
+          "source": "ITVX"
         },
         {
-          "title": "Holly Ramsay and famous family dote over baby daughter Daphne in sweet xmas PJs",
+          "title": "Gracie Abrams and Paul Mescal Are Engaged After Two Years of Dating",
           "snippet": "",
-          "url": "https://www.thesun.co.uk/tvandshowbiz/41531711/tilly-ramsay-shares-sweet-family-christmas-with-baby-daphne/",
-          "source": "The Sun"
+          "url": "https://www.instyle.com/gracie-abrams-paul-mescal-engaged-megawatt-ring-12440682",
+          "source": "InStyle"
         }
       ],
       "link": "https://imtaqin.id/"
     },
     {
-      "title": "oplichting",
-      "trafficCount": "100+",
-      "pubDate": "Sat, 2 Jan 2027 00:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3F6sz3ef3t0MnVFWNDj5FBSBLIDUSkTbS8boHPWp4Ipe5VImIBrV6tHNzJwc",
-      "pictureSource": "Plusonline.nl",
+      "title": "qatar airways",
+      "trafficCount": "500+",
+      "pubDate": "Sat, 2 Jan 2027 07:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZiazxMbbXR-PMJ7EhzctKSQ3ImMy4zDFAdwr5lQKp1I8rA_kNrzPgekZLDZY",
+      "pictureSource": "Simple Flying",
       "relatedSearch": [
         {
-          "title": "Politie over AI-oplichting: ‘Ze zijn zo gewiekst. Ze weten zoveel van je’",
+          "title": "1 Week To Qatar Airways A321LR Debut: Doored Suites On 3 Routes (With A Catch)",
           "snippet": "",
-          "url": "https://www.plusonline.nl/veilig-online/politie-over-ai-oplichting-ze-zijn-zo-gewiekst-ze-weten-zoveel-van-je/",
-          "source": "Plusonline.nl"
+          "url": "https://simpleflying.com/1-week-to-qatar-airways-a321lr-debut-doored-suites-on-3-routes-with-a-catch/",
+          "source": "Simple Flying"
         },
         {
-          "title": "Politie over AI-oplichting: `Ze zijn zo gewiekst. Ze weten zoveel van je`",
+          "title": "Qatar Airways Returns Airbus A380 Superjumbo to Storage As It Hasn't Carried Any Passengers Since February",
           "snippet": "",
-          "url": "https://drimble.nl/dossiers/consumenten/109042647/politie-over-ai-oplichting-ze-zijn-zo-gewiekst-ze-weten-zoveel-van-je.html",
-          "source": "Drimble"
+          "url": "https://www.paddleyourownkanoo.com/2026/12/30/qatar-airways-returns-airbus-a380-superjumbo-to-storage-as-it-hasnt-carried-any-passengers-since-february/",
+          "source": "PYOK"
         },
         {
-          "title": "Zo herken je een nepvideo of AI-video",
+          "title": "Qatar Airways Sends Its A380 A7-APC to Storage in Tarbes",
           "snippet": "",
-          "url": "https://pasqualepillitteri.it/nl/news/50025/nepvideo-ai-video-herkennen",
-          "source": "Pasquale Pillitteri"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "mariona ortiz",
-      "trafficCount": "100+",
-      "pubDate": "Sat, 2 Jan 2027 00:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUZfJB5IYlCXoa5LZqI-TrddHOYMq1HnnvLlwjCdVJbWQcigBXAbnjcEh4cFg",
-      "pictureSource": "Heraldo de Aragón",
-      "relatedSearch": [
-        {
-          "title": "Mariona Ortiz se despide emocionada del Casademont Zaragoza ante un pabellón lleno: \"Cuesta mucho marcharse de un sitio donde eres muy feliz\"",
-          "snippet": "",
-          "url": "https://www.heraldo.es/noticias/deportes/baloncesto/2026/12/29/mariona-ortiz-se-despide-emocionada-casademont-zaragoza-ante-un-pabellon-lleno-cuesta-mucho-marcharse-un-sitio-donde-eres-muy-feliz-2080763.html",
-          "source": "Heraldo de Aragón"
-        },
-        {
-          "title": "El Valencia Basket se cuela en la fiesta de despedida de Mariona (61-90)",
-          "snippet": "",
-          "url": "https://www.aragonplay.es/aragondeporte/baloncesto/casademont-zaragoza/valencia-basket-cuela-fiesta-despedida-mariona-61-90.html",
-          "source": "Aragón Play"
-        },
-        {
-          "title": "EL PRÍNCIPE FELIPE DESPIDE A MARIONA ORTIZ",
-          "snippet": "",
-          "url": "https://www.casademontzaragoza.es/noticias/el-pr%C3%ADncipe-felipe-despide-mariona-ortiz",
-          "source": "Basket Zaragoza |"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "vertele",
-      "trafficCount": "200+",
-      "pubDate": "Sat, 2 Jan 2027 00:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROfIDvPFa3TxW4_mBE83T7a7ZyLH9CtV8PUBo2kwVKAapq876U8_r0ItJHRUs",
-      "pictureSource": "El Periódico",
-      "relatedSearch": [
-        {
-          "title": "Denuncian ante la Fiscalía al invitado de 'En boca de todos' que aseguró haber atropellado a un inmigrante",
-          "snippet": "",
-          "url": "https://www.elperiodico.com/es/tele/yotele/20261228/denuncian-fiscalia-invitado-boca-aseguro-haber-atropellado-inmigrante-137868159",
-          "source": "El Periódico"
-        },
-        {
-          "title": "Nacho Abad pone en manos de la Fiscalía el vídeo de un invitado que confiesa un «delito» en directo",
-          "snippet": "",
-          "url": "https://okdiario.com/cool/television/nacho-abad-pone-manos-fiscalia-video-invitado-que-confiesa-delito-directo-21455478",
-          "source": "OkDiario"
-        },
-        {
-          "title": "“Vomitivo y asqueroso”, o sea, ‘En boca de todos’",
-          "snippet": "",
-          "url": "https://elpais.com/television/2026-12-24/vomitivo-y-asqueroso-o-sea-en-boca-de-todos.html",
-          "source": "EL PAÍS"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "christian horner",
-      "trafficCount": "100+",
-      "pubDate": "Sat, 2 Jan 2027 00:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7yt3RBfBArUbTDJLEFosvEBmBjkYeByo2CvtvxdbvZspv_5WCx51KlUNrXeU",
-      "pictureSource": "BBC",
-      "relatedSearch": [
-        {
-          "title": "F1: Christian Horner in the running to be Ferrari team boss",
-          "snippet": "",
-          "url": "https://www.bbc.com/sport/formula1/articles/cqd00j2734pxo",
-          "source": "BBC"
-        },
-        {
-          "title": "Ferrari signs Christian Horner, Lewis Hamilton retires and more ridiculously early predictions for F1 2027",
-          "snippet": "",
-          "url": "https://www.planetf1.com/news/f1-2027-predictions",
-          "source": "PlanetF1"
-        },
-        {
-          "title": "Ferrari fans flood CEO’s Instagram with calls to resign over Horner saga",
-          "snippet": "",
-          "url": "https://www.gpblog.com/en/news/ferrari-fans-flood-ceos-instagram-with-calls-to-resign-over-horner-saga",
-          "source": "GPblog"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "tubos reunidos",
-      "trafficCount": "100+",
-      "pubDate": "Sat, 2 Jan 2027 00:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSujnMphpm5E52Ev8kWCJy2u0S2bP7UG7FWxy8hpiMdyqO-rDKOTu3RhHD-gbc",
-      "pictureSource": "El Correo",
-      "relatedSearch": [
-        {
-          "title": "Los trabajadores de Tubos Reunidos de Trapagaran votan por unanimidad a favor de la india Welspun",
-          "snippet": "",
-          "url": "https://www.elcorreo.com/economia/trabajadores-tubos-reunidos-trapagaran-votan-unanimidad-favor-20261228111834-nt.html",
-          "source": "El Correo"
-        },
-        {
-          "title": "El juez desestima la demanda de la SEPI para mejorar la calidad de la deuda con Tubos Reunidos",
-          "snippet": "",
-          "url": "https://cincodias.elpais.com/companias/2026-12-23/el-juez-desestima-la-demanda-de-la-sepi-para-mejorar-la-calidad-de-la-deuda-con-tubos-reunidos.html",
-          "source": "Cinco Días"
-        },
-        {
-          "title": "» ESK llama a llenar las calles de Aiaraldea para defender cerca de mil empleos en Tubos Reunidos y Maderas de Llodio",
-          "snippet": "",
-          "url": "https://radiollodio.com/2026/12/30/esk-llama-a-llenar-las-calles-de-aiaraldea-para-defender-cerca-de-mil-empleos-en-tubos-reunidos-y-maderas-de-llodio/",
-          "source": "Radio Llodio"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "rafael jódar",
-      "trafficCount": "200+",
-      "pubDate": "Sat, 2 Jan 2027 00:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf7laRQKKxJ4BJRhSWPqnuimj0vrfoaH2ZLqRr2nLLvAWG_6ZZWjnr53qKBv8",
-      "pictureSource": "ATP Tour",
-      "relatedSearch": [
-        {
-          "title": "Jodar, Fils among those eyeing early-season climb in PIF ATP Rankings",
-          "snippet": "",
-          "url": "https://www.atptour.com/en/news/jodar-pif-atp-rankings-projection-2027-january",
-          "source": "ATP Tour"
-        },
-        {
-          "title": "Badosa eyes strong start at United Cup Sydney after rediscovering her game",
-          "snippet": "",
-          "url": "https://www.wtatennis.com/news/4630196/paula-badosa-eyes-strong-start-at-united-cup-sydney-after-rediscovering-her-game-again",
-          "source": "WTA Tennis"
-        },
-        {
-          "title": "Spain’s new Rafa shrugs off comparisons to lead United Cup charge",
-          "snippet": "",
-          "url": "https://www.nine.com.au/sport/tennis/spain-united-cup-team-rafael-jodar-comparison-paula-badosa-preview-20270101-p61pkm.html",
-          "source": "Nine.com.au"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "johnny davis real madrid",
-      "trafficCount": "200+",
-      "pubDate": "Sat, 2 Jan 2027 00:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrh7nRmvwoX9dZKNrlcHEYxQWujObdBi4GhcOp12iC3q1l4I0n4RhIXL808F4",
-      "pictureSource": "Eurohoops",
-      "relatedSearch": [
-        {
-          "title": "Johnny Davis confirms move to Real Madrid",
-          "snippet": "",
-          "url": "https://www.eurohoops.net/en/euroleague/2058221/real-madrid-reportedly-reach-agreement-with-johnny-davis/",
-          "source": "Eurohoops"
-        },
-        {
-          "title": "Real Madrid Eyes Johnny Davis from Turkish League",
-          "snippet": "",
-          "url": "https://piratasdelbasket.net/en/real-madrid-eyes-johnny-davis-from-turkish-league",
-          "source": "piratasdelbasket"
-        },
-        {
-          "title": "Johnny Davis joins Real Madrid after his NBA career",
-          "snippet": "",
-          "url": "https://karlobag.eu/en/sports/johnny-davis-confirms-real-madrid-move-as-former-nba-tenth-draft-pick-prepares-f-4o737/",
-          "source": "KarloBag.eu"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "gasto",
-      "trafficCount": "200+",
-      "pubDate": "Sat, 2 Jan 2027 00:10:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_7O7VJ0LjAP27MkSoSCyLzKW6djCAP2cPKYIQl9ONrH-LVqvoAchhcAG3X2A",
-      "pictureSource": "La Nueva España",
-      "relatedSearch": [
-        {
-          "title": "Cambios en la pensión de viudedad y en lo que se recibe al final de mes: \"Habrá muchas cosas que cambiar\"",
-          "snippet": "",
-          "url": "https://www.lne.es/economia/2026/12/29/cambios-pension-viudedad-recibe-final-137917944.html",
-          "source": "La Nueva España"
-        },
-        {
-          "title": "Seguridad Social dedica más de 200.000 millones de euros a costear las pensiones en 2026",
-          "snippet": "",
-          "url": "https://www.eleconomista.es/economia/noticias/14040996/12/26/seguridad-social-dedica-mas-de-200000-millones-de-euros-a-costear-las-pensiones-en-2026.html",
-          "source": "El Economista"
-        },
-        {
-          "title": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
-          "snippet": "",
-          "url": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html",
-          "source": "EL PAÍS"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "grand theft auto",
-      "trafficCount": "200+",
-      "pubDate": "Sat, 2 Jan 2027 00:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc-5vXKR8G_ShpeyOl8DfSI8secme_G7E1Z19pHjAvlS6MlncyCB3qRuD7Mt8",
-      "pictureSource": "Complex",
-      "relatedSearch": [
-        {
-          "title": "‘Grand Theft Auto VI’ Theory Suggests Unsettling NPCs Are ‘Trapped Souls’",
-          "snippet": "",
-          "url": "https://www.complex.com/pop-culture/a/treyalston/gta-6-trapped-souls-theory",
-          "source": "Complex"
-        },
-        {
-          "title": "An unofficial port of GTA 6 in the CNF version produces 35 FPS and distorts Lucia's hairstyle on old drivers.",
-          "snippet": "",
-          "url": "https://en.gamegpu.com/news/igry/neofitsialnyj-port-gta-6-v-versii-cnf-vydajot-35-fps-i-iskazhaet-prichjosku-lusii-na-starykh-drajverakh",
-          "source": "GameGPU"
-        },
-        {
-          "title": "Unreleased GTA VI build nears 60 FPS at 4K DLSS Quality on an RTX 5090, but suffers from 9 FPS lows",
-          "snippet": "",
-          "url": "https://www.notebookcheck.net/Unreleased-GTA-VI-build-nears-60-FPS-at-4K-DLSS-Quality-on-an-RTX-5090-but-suffers-from-9-FPS-lows.1488769.0.html",
-          "source": "Notebookcheck"
+          "url": "https://migflug.com/afterburner/qatar-airways-a380-a7-apc-tarbes-storage-tarmac-aerosave-2026/",
+          "source": "MiGFlug"
         }
       ],
       "link": "https://imtaqin.id/"
